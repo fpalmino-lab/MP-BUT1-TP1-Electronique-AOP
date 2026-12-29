@@ -10,7 +10,7 @@ TP1 d'électronique, BUT1 Mesures Physiques (IUT NFC) : l'ampli op en régime sa
 
 - **Parcours TP1** : visualisation de la saturation, comparateur, trigger de Schmitt (E = 0 V, 6 V et 3 V). Chaque montage se fait en cinq étapes : choisir, prévoir, câbler, mesurer, contrôler.
 - **Exploration libre avec AOP** : comparateurs et trigger, suiveur et amplificateurs, intégrateur et dérivateur, filtres passifs.
-- **Fiches** : montages en saturation, brochage et caractéristiques du TL081.
+- **Fiches** : principaux montages, brochage et caractéristiques du TL081.
 - **Récapitulatif** à imprimer ou à enregistrer en PDF.
 
 ## Utilisation
